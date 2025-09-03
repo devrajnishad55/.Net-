@@ -1,0 +1,83 @@
+
+Session - 10  Arrays – Part 1  
+
+---------------------------------------------------  
+# What is an Array?
+
+- An array is a collection of **similar data types** stored in **contiguous memory**.  
+- It helps to **store multiple values** under a single variable name.
+
+- Syntax:
+datatype[] arrayName = new datatype[size];
+
+Example:
+int[] marks = new int[5];
+
+---------------------------------------------------  
+- Why Use Arrays?
+
+- To store multiple values using a single variable  
+- Reduces code length and memory waste  
+- Helps in looping through large sets of data  
+
+---------------------------------------------------  
+- Real-World Example:
+
+- Suppose we are creating a system to store **student marks** of 5 subjects.  
+Without Array:  
+int m1, m2, m3, m4, m5;
+
+With Array:
+int[] marks = new int[5]; // Stores marks[0] to marks[4]
+
+---------------------------------------------------  
+- How to Store Values in Array?
+
+marks[0] = 78;  
+marks[1] = 85;  
+marks[2] = 90;  
+marks[3] = 88;  
+marks[4] = 95;
+
+---------------------------------------------------  
+- How to Print Array Elements using Loop?
+
+for(int i = 0; i < 5; i++)  
+{  
+   Console.WriteLine("Subject " + (i+1) + ": " + marks[i]);  
+}
+
+---------------------------------------------------  
+- Shortcut: Array Initialization
+
+int[] marks = { 78, 85, 90, 88, 95 };
+
+for(int i = 0; i < marks.Length; i++)  
+{  
+   Console.WriteLine("Marks: " + marks[i]);  
+}
+
+---------------------------------------------------  
+- Array Properties
+
+- Length → Total number of elements  
+Console.WriteLine(marks.Length); // Output: 5
+
+- Index → Starts from 0 to (Length - 1)
+
+---------------------------------------------------  
+# Real-World Use Case:
+
+- Attendance System  
+- Storing marks of students  
+- Weekly sales data  
+- Daily temperature readings  
+
+---------------------------------------------------  
+# Summary:
+
+- Arrays store multiple values of the same type  
+- Use index to access and update values  
+- Loops help in displaying or processing data  
+- Arrays are widely used in real-time applications  
+

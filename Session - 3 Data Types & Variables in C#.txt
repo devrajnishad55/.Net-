@@ -1,0 +1,87 @@
+Session - 3: Data Types & Variables in C#
+-----------------------------------------
+
+What is a Variable?
+-------------------
+- A variable is like a container that stores data (value).
+- You can change its value any time during the program.
+
+Real-World Example:
+-------------------
+Imagine a jar labeled "Sugar" (that’s the variable name), and inside it is 2 kg of sugar (that’s the value).
+
+What is a Data Type?
+--------------------
+- Data Type tells the computer what kind of value the variable holds.
+- Examples: Numbers, Text, Decimal, True/False
+
+Basic Data Types in C#:
+------------------------
+1. int       --> Stores whole numbers (e.g., 10, -20)
+2. float     --> Stores decimal numbers (e.g., 3.14)
+3. double    --> Stores larger decimal numbers
+4. char      --> Stores a single character (e.g., 'A')
+5. string    --> Stores text (e.g., "Hello")
+6. bool      --> Stores true or false
+
+How to Declare a Variable:
+--------------------------
+Syntax:
+<data_type> <variable_name> = <value>;
+
+Examples:
+int age = 25;
+float price = 99.99f;
+char grade = 'A';
+string name = "Yash";
+bool isStudent = true;
+
+Important:
+----------
+- Use 'f' for float values (e.g., 99.99f)
+- Always end each statement with ;
+
+Real-Life Example (Student Record):
+-----------------------------------
+string studentName = "Ravi";
+int studentAge = 20;
+char studentGrade = 'B';
+bool passed = true;
+
+Console.WriteLine("Student: " + studentName);
+Console.WriteLine("Age: " + studentAge);
+Console.WriteLine("Grade: " + studentGrade);
+Console.WriteLine("Passed: " + passed);
+
+Naming Rules for Variables:
+---------------------------
+-Start with a letter
+-No spaces or special characters (use underscore _)
+-Use meaningful names (e.g., userAge, totalAmount)
+
+Wrong Examples:
+int 1number = 5;       -->  Starts with number
+string my name = "A";  -->  Has space
+float price@ = 10.5f;  -->  Special character
+
+Correct Examples:
+int number1 = 5;
+string my_name = "A";
+
+Why Variables are Important:
+----------------------------
+-Store user input
+-Perform calculations
+-Display output
+-Reuse values
+
+Tools Needed:
+-------------
+- Visual Studio
+- .NET Framework installed
+
+Next Topics:
+------------
+-Accepting input from users
+-Type conversion (e.g., string to int)
+-Basic operators (+, -, *, /)

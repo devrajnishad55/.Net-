@@ -1,0 +1,105 @@
+Session - 9  Looping Statement – Part 3 (Pattern Programs)  
+Full Stack Dot Net
+
+---------------------------------------------------
+Topics Covered:
+1. Pattern Printing using Nested Loops  
+2. Star Pattern - Increasing  
+3. Star Pattern - Decreasing  
+4. Number Pattern  
+5. Pyramid Pattern  
+
+---------------------------------------------------
+1. Star Pattern - Increasing
+
+*
+**
+***
+****
+*****
+
+Code:
+for(int i = 1; i <= 5; i++) {
+   for(int j = 1; j <= i; j++) {
+      Console.Write("*");
+   }
+   Console.WriteLine();
+}
+
+---------------------------------------------------
+2. Star Pattern - Decreasing
+
+*****
+****
+***
+**
+*
+
+Code:
+for(int i = 5; i >= 1; i--) {
+   for(int j = 1; j <= i; j++) {
+      Console.Write("*");
+   }
+   Console.WriteLine();
+}
+
+---------------------------------------------------
+3. Number Pattern
+
+1  
+12  
+123  
+1234  
+12345
+
+Code:
+for(int i = 1; i <= 5; i++) {
+   for(int j = 1; j <= i; j++) {
+      Console.Write(j);
+   }
+   Console.WriteLine();
+}
+
+---------------------------------------------------
+4. Reverse Number Pattern
+
+54321  
+5432  
+543  
+54  
+5
+
+Code:
+for(int i = 5; i >= 1; i--) {
+   for(int j = 5; j >= i; j--) {
+      Console.Write(j);
+   }
+   Console.WriteLine();
+}
+
+---------------------------------------------------
+5. Pyramid Pattern
+
+    *  
+   ***  
+  *****  
+ *******  
+*********
+
+Code:
+for(int i = 1; i <= 5; i++) {
+   for(int j = 5; j > i; j--) {
+      Console.Write(" ");
+   }
+   for(int k = 1; k <= (2 * i - 1); k++) {
+      Console.Write("*");
+   }
+   Console.WriteLine();
+}
+
+---------------------------------------------------
+Summary:
+
+- Nested loops are useful for pattern printing  
+- Outer loop = rows, Inner loop = columns  
+- Patterns help in logic building and interviews  

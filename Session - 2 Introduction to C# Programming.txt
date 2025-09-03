@@ -1,0 +1,75 @@
+Session - 2: Introduction to C# Programming
+------------------------------------------
+
+What is C#?
+-----------
+- C# (pronounced "C-Sharp") is a modern, object-oriented programming language developed by Microsoft.
+- It is part of the .NET Framework and is used to build Windows applications, websites, games, and more.
+
+Real-World Example:
+-------------------
+Imagine you're creating a basic calculator on your computer. You want it to add, subtract, multiply, and divide numbers. C# helps you build that app!
+
+Why Learn C#?
+-------------
+- Easy to read and write for beginners.
+- Strong support from Microsoft.
+- Widely used in industry (desktop, web, game development).
+- Works well with Visual Studio (free software to write code).
+
+Key Features of C#:
+-------------------
+- Simple syntax (similar to English).
+- Type-safe (helps avoid errors).
+- Object-Oriented (uses classes & objects).
+- Strongly typed (each variable has a fixed type).
+
+First C# Program:
+-----------------
+using System;
+
+class HelloWorld
+{
+    static void Main()
+    {
+        Console.WriteLine("Hello, World!");
+    }
+}
+
+Explanation:
+------------
+- using System;        --> Allows us to use built-in functions.
+- class HelloWorld     --> Our program is inside a class.
+- static void Main()   --> Entry point. The program starts here.
+- Console.WriteLine()  --> Prints text on the screen.
+
+Real Example (Bank):
+--------------------
+If a bank wants to show a welcome message to customers who log in, this C# code can help:
+
+Console.WriteLine("Welcome to ABC Bank!");
+
+Tools Needed:
+-------------
+- Visual Studio (Free IDE)
+- .NET SDK (to run and compile C# code)
+
+Basic Concepts Covered:
+-----------------------
+- Syntax of C#
+- How to write and run your first program
+- Output to the screen using Console.WriteLine()
+
+Next Topics:
+------------
+-Variables in C#
+-Data Types
+-Input from User
+-Simple Calculations
+
+Motivation for Beginners:
+-------------------------
+-If you can use a smartphone, you can learn C#!
+-Focus on understanding concepts, not memorizing.
+-C# is a powerful skill for jobs in IT industry.
+

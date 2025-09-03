@@ -1,0 +1,160 @@
+Lecture 11 – Polymorphism in C#
+
+1) What is Polymorphism?
+   - "Poly" = many, "Morphism" = forms.
+   - Polymorphism means one name, many forms.
+   - In C# → allows methods to behave differently based on context.
+   - Two types:
+     a) Compile-time Polymorphism (Method Overloading, Operator Overloading)
+     b) Runtime Polymorphism (Method Overriding)
+
+----------------------------------------------------
+
+2) Compile-time Polymorphism (Method Overloading)
+   - Same method name with different parameters.
+   - Decided at compile time.
+
+Example 1: Method Overloading
+
+using System;
+
+class MathOperation
+{
+    public int Add(int a, int b)
+    {
+        return a + b;
+    }
+
+    public double Add(double a, double b)
+    {
+        return a + b;
+    }
+
+    public int Add(int a, int b, int c)
+    {
+        return a + b + c;
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        MathOperation m = new MathOperation();
+        Console.WriteLine(m.Add(2, 3));
+        Console.WriteLine(m.Add(2.5, 3.5));
+        Console.WriteLine(m.Add(1, 2, 3));
+    }
+}
+
+Output:
+5
+6
+6
+
+----------------------------------------------------
+
+3) Runtime Polymorphism (Method Overriding)
+   - Base class method is redefined in derived class.
+   - Uses virtual (in base) and override (in child).
+   - Decided at runtime.
+
+Example 2: Method Overriding
+
+using System;
+
+class Animal
+{
+    public virtual void Sound()
+    {
+        Console.WriteLine("Animal makes sound");
+    }
+}
+
+class Dog : Animal
+{
+    public override void Sound()
+    {
+	   
+        Console.WriteLine("Dog barks");
+    }
+}
+
+class Cat : Animal
+{
+    public override void Sound()
+    {
+        Console.WriteLine("Cat meows");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Animal a;
+
+        a = new Dog();
+        a.Sound();
+
+        a = new Cat();
+        a.Sound();
+    }
+}
+
+Output:
+Dog barks
+Cat meows
+
+----------------------------------------------------
+
+4) Operator Overloading (Extra Example)
+   - We can redefine operators for user-defined types.
+
+Example 3: Operator Overloading
+
+using System;
+
+class Complex
+{
+    public int real, imag;
+
+    public Complex(int r, int i)
+    {
+        real = r;
+        imag = i;
+    }
+
+    public static Complex operator +(Complex c1, Complex c2)
+    {
+        return new Complex(c1.real + c2.real, c1.imag + c2.imag);
+    }
+
+    public void Display()
+    {
+        Console.WriteLine(real + " + " + imag + "i");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Complex c1 = new Complex(2, 3);
+        Complex c2 = new Complex(4, 5);
+        Complex c3 = c1 + c2;
+        c3.Display();
+    }
+}
+
+Output:
+6 + 8i
+
+----------------------------------------------------
+
+Summary:
+- Polymorphism = many forms.
+- Compile-time → Method Overloading, Operator Overloading.
+- Runtime → Method Overriding with virtual & override.
+- Increases flexibility and reusability in OOP.
+

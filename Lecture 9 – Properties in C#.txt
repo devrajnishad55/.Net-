@@ -1,0 +1,135 @@
+Lecture 9 – Properties in C#
+
+1) What are Properties?
+   - Special methods in C# to access private fields.
+   - Work like variables but internally use get and set.
+   - Help in encapsulation and data protection.
+
+2) Why Properties?
+   - To protect fields.
+   - To add validation.
+   - To control how values are read and written.
+
+3) Syntax:
+   access_modifier data_type PropertyName
+   {
+       get { return fieldName; }
+       set { fieldName = value; }
+   }
+
+----------------------------------------------------
+
+Example 1: Basic Property
+
+using System;
+
+class Student
+{
+    private string name;
+
+    public string Name
+    {
+        get { return name; }
+        set { name = value; }
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Student s = new Student();
+        s.Name = "Rahul";               // setter
+        Console.WriteLine(s.Name);      // getter
+    }
+}
+
+Output:
+Rahul
+
+----------------------------------------------------
+
+Example 2: Property with Validation
+
+using System;
+
+class Employee
+{
+    private int age;
+
+    public int Age
+    {
+        get { return age; }
+        set
+        {
+            if (value > 18)
+                age = value;
+            else
+                Console.WriteLine("Age must be greater than 18");
+        }
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Employee e = new Employee();
+        e.Age = 15;      // invalid
+        e.Age = 25;      // valid
+        Console.WriteLine("Age = " + e.Age);
+    }
+}
+
+Output:
+Age must be greater than 18
+Age = 25
+
+----------------------------------------------------
+
+4) Auto-Implemented Properties
+   - Shortcut way, no need for extra fields.
+
+class Product
+{
+    public int Id { get; set; }
+    public string Name { get; set; }
+}
+
+Usage:
+Product p = new Product();
+p.Id = 101;
+p.Name = "Laptop";
+Console.WriteLine(p.Id + " " + p.Name);
+
+Output:
+101 Laptop
+
+----------------------------------------------------
+
+5) Read-Only and Write-Only Properties
+
+class Car
+{
+    private string model = "Tesla";
+
+    public string Model       // Read-Only
+    {
+        get { return model; }
+    }
+
+    private string color;
+    public string Color       // Write-Only
+    {
+        set { color = value; }
+    }
+}
+
+----------------------------------------------------
+
+Summary:
+- Properties = Encapsulation tool.
+- Allow controlled access to fields.
+- Can be Normal, Auto, Read-only, Write-only.
+- Useful for validation and security.
+

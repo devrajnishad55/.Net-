@@ -1,0 +1,54 @@
+//** Task 1: Program check even or odd number **\\
+
+static void Main(string[] args)
+{
+    int a;
+    Console.WriteLine("Enter Number to Check Even or Odd");
+    a = int.Parse(Console.ReadLine());
+    if (a % 2 == 0 )
+    {
+        Console.WriteLine("This is Even Number"+a);
+    }
+    else
+    {
+        Console.WriteLine("This is Odd Number"+a);
+    }
+}
+
+
+//** Task 2: Program using switch → print day of week **\\
+
+static void Main(string[] args)
+{
+    int day;
+    Console.WriteLine("Enter Number To Check Days");
+    day = int.Parse(Console.ReadLine());
+    switch (day)
+    {
+        case 1:
+            Console.WriteLine("Today is Monday");
+            break;
+        case 2:
+            Console.WriteLine("Today is Teusday");
+            break;
+        case 3:
+            Console.WriteLine("Today is Wednsday");
+            break;
+        case 4:
+            Console.WriteLine("Today is Thusday");
+            break;
+        case 5:
+            Console.WriteLine("Today is Friday");
+            break;
+        case 6:
+            Console.WriteLine("Today is Saturday");
+            break;
+        case 7:
+            Console.WriteLine("Today is Sunday Enjoy your Day");
+            break;
+    }
+
+
+//** Task 3: Library example → if stock > 0 → print "Available" else "Not Available" **\\
+
+

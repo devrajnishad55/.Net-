@@ -1,0 +1,149 @@
+Lecture 14 – File Handling in C#
+
+1) What is File Handling?
+   - File handling allows reading and writing data from files.
+   - Provides way to store data permanently.
+   - Namespace used: System.IO
+
+2) Important Classes in System.IO
+   - File        → for file operations (create, copy, delete, exists)
+   - FileInfo    → provides instance methods for file operations
+   - StreamReader → for reading text file
+   - StreamWriter → for writing text file
+   - BinaryReader / BinaryWriter → for binary files
+
+----------------------------------------------------
+
+Example 1: Create and Write to File
+
+using System;
+using System.IO;
+
+class Program
+{
+    static void Main()
+    {
+        string path = "test.txt";
+        File.WriteAllText(path, "Hello C# File Handling!");
+        Console.WriteLine("File created and text written.");
+    }
+}
+
+Output:
+File created and text written.
+
+----------------------------------------------------
+
+Example 2: Read from File
+
+using System;
+using System.IO;
+
+class Program
+{
+    static void Main()
+    {
+        string path = "test.txt";
+        string data = File.ReadAllText(path);
+        Console.WriteLine("File Content: " + data);
+    }
+}
+
+Output:
+File Content: Hello C# File Handling!
+
+----------------------------------------------------
+
+Example 3: Using StreamWriter and StreamReader
+
+using System;
+using System.IO;
+
+class Program
+{
+    static void Main()
+    {
+        string path = "student.txt";
+
+        // Writing to file
+        using (StreamWriter sw = new StreamWriter(path))
+        {
+            sw.WriteLine("Name: Rahul");
+            sw.WriteLine("Class: 10th");
+            sw.WriteLine("Marks: 90");
+        }
+
+        Console.WriteLine("Data written successfully!");
+
+        // Reading from file
+        using (StreamReader sr = new StreamReader(path))
+        {
+            string line;
+            while ((line = sr.ReadLine()) != null)
+            {
+                Console.WriteLine(line);
+            }
+        }
+    }
+}
+
+Output:
+Data written successfully!
+Name: Rahul
+Class: 10th
+Marks: 90
+
+----------------------------------------------------
+
+Example 4: Append text to File
+
+using System;
+using System.IO;
+
+class Program
+{
+    static void Main()
+    {
+        string path = "student.txt";
+        File.AppendAllText(path, "\nExtra Note: Excellent Student");
+        Console.WriteLine("Text appended!");
+    }
+}
+
+Output:
+Text appended!
+
+----------------------------------------------------
+
+Example 5: Check if File Exists
+
+using System;
+using System.IO;
+
+class Program
+{
+    static void Main()
+    {
+        string path = "student.txt";
+
+        if (File.Exists(path))
+            Console.WriteLine("File exists.");
+        else
+            Console.WriteLine("File not found.");
+    }
+}
+
+Output:
+File exists.
+
+----------------------------------------------------
+
+Summary:
+- File Handling = store data permanently.
+- Namespace: System.IO
+- Classes:
+   * File / FileInfo → file operations
+   * StreamWriter → write to file
+   * StreamReader → read from file
+   * AppendAllText → add new content
+- Important for data storage in applications.

@@ -1,0 +1,140 @@
+1. Write a program to display declaration of variable and print this. 
+2. Write a program to display value of any variable accept from user.
+
+static void Main(string[] args)
+{
+    string Name, Email;
+    Console.WriteLine("Enter Your Name");
+    Name = Console.ReadLine();
+    Console.WriteLine("Enter your email");
+    Email = Console.ReadLine();
+    Console.WriteLine("Your Name is " + Name);
+    Console.WriteLine("Your Email is " + Email);
+}
+
+
+3. Write a program to print student details (Name,Rollno).
+
+static void Main(string[] args)
+{
+    string Name;
+    int Rollno;
+    Console.WriteLine("Enter Your Name");
+    Name = Console.ReadLine();
+    Console.WriteLine("Enter Your Roll No.");
+    Rollno = int.Parse(Console.ReadLine());
+    Console.WriteLine("Student Name is :- " + Name);
+    Console.WriteLine("Student Roll no. is  :- " + Rollno);
+}
+
+
+4. Write a program for Employs to print Emp _ name , Emp _ id & salary
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5. Write a program to find student Report (total marks of 5 subjects) accept Marks from user. 
+
+static void Main(string[] args)
+{
+    double Parcentage;
+    int Maths, Science, Physics, Chemetry, Biology, Total;
+    Console.WriteLine("Enter Your Maths Marks:- ");
+    Maths = int.Parse(Console.ReadLine());
+    Console.WriteLine("Enter Your Science Marks:- ");
+    Science = int.Parse(Console.ReadLine());
+    Console.WriteLine("Enter Your Physics Marks:- ");
+    Physics = int.Parse(Console.ReadLine());
+    Console.WriteLine("Enter Your Chemestry Marks:- ");
+    Chemetry = int.Parse(Console.ReadLine());
+    Console.WriteLine("Enter Your Biology Marks:- ");
+    Biology = int.Parse(Console.ReadLine());
+    Total = Maths + Science + Physics + Chemetry + Biology;
+    Parcentage = Total / 5f;
+    Console.WriteLine("Your Maths Marks is :- " + Maths);
+    Console.WriteLine("Your Science Marks is :- " + Science);
+    Console.WriteLine("Your Physics Marks is :- " + Physics);
+    Console.WriteLine("Your Chemestry Marks is :- " + Chemetry);
+    Console.WriteLine("Your Biology Marks is :- " + Biology);
+    Console.WriteLine("Total :- " + Total+"/500");
+    Console.WriteLine("Toatl Parcentage is :- " + Parcentage);
+}
+------------------------------------------------------------------------------------------------------------------
+
+6. Write a program to find sum of digits accept number from user. 
+
+static void Main(string[] args)
+{
+    int a, b, c;
+    Console.WriteLine("Enter Frist Number:- ");
+    a = int.Parse(Console.ReadLine());
+    Console.WriteLine("Enter Second Number:- ");
+    b = int.Parse(Console.ReadLine());
+    c = a + b;
+    Console.WriteLine($"a + b = " + c);
+}
+------------------------------------------------------------------------------------------------------------------------
+
+7. Using Switch Case. Take One Input from User and print Days;
+
+static void Main(string[] args)
+{
+
+    int day;
+    day = int.Parse(Console.ReadLine());
+    Console.WriteLine("Selected Day is " + day);
+    switch (day)
+    {
+        case 1:
+            Console.WriteLine("Today is Monday");
+            break;
+        case 2:
+            Console.WriteLine("Today is Thushday");
+            break;
+        case 3:
+            Console.WriteLine("Today is Wednsday");
+            break;
+        case 4:
+            Console.WriteLine("Today is Thasday");
+            break;
+        case 5:
+            Console.WriteLine("Todat is Friday");
+            break;
+        case 6:
+            Console.WriteLine("Today is Satrday");
+            break;
+        case 7:
+            Console.WriteLine("Break Day");
+            break;
+    }
+}
+
+Q1) Accept radius from command line and calculate circle area.
+
+static void Main(string[] args)
+{
+    int a;
+    float b,c;
+    Console.WriteLine("Calculate area for a Circle Using Radius");
+    a = int.Parse(Console.ReadLine());
+    b = 3.14f;
+    c = b * a * 2;
+    Console.WriteLine("This is the area of circle" + c);
+
+
+}

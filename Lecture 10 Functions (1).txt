@@ -1,0 +1,193 @@
+===============================
+      FUNCTIONS IN C#
+===============================
+
+1) DEFINITION:
+---------------
+- Function = Block of code that does a specific task.
+- Also called Method in C#.
+- Can take inputs (parameters) and can return a value.
+- Helps in code reuse and clarity.
+
+2) SYNTAX:
+-----------
+returnType FunctionName(parameters)
+{
+    // code
+    return value;   // (if returnType is not void)
+}
+
+3) TYPES OF FUNCTIONS:
+-----------------------
+a) No Parameters, No Return
+b) With Parameters, No Return
+c) No Parameters, With Return
+d) With Parameters, With Return
+
+4) EXAMPLES:
+------------
+
+a) No Parameters, No Return
+----------------------------
+static void Greet()
+{
+    Console.WriteLine("Hello!");
+}
+
+b) With Parameters, No Return
+------------------------------
+static void PrintName(string name)
+{
+    Console.WriteLine("Name: " + name);
+}
+
+c) No Parameters, With Return
+------------------------------
+static int GetNumber()
+{
+    return 100;
+}
+
+d) With Parameters, With Return
+--------------------------------
+static int Add(int a, int b)
+{
+    return a + b;
+}
+
+5) CALLING FUNCTIONS:
+----------------------
+- Just write the function name and pass arguments if needed.
+Example:
+Greet();
+PrintName("Dev");
+int num = GetNumber();
+int sum = Add(5, 7);
+
+===============================
+NOTE:
+- 'static' used to call function without object.
+- Return type 'void' means no return value.
+- Parameters pass data into function.
+===============================
+
+    //No Paramter With No Return
+    class Functions
+    {
+         string name; 
+        public  void Info()
+        {
+
+            Console.WriteLine("Enter Name");
+            name = Console.ReadLine();
+            Console.WriteLine("Welcome :) " +name);    
+        }
+
+    }
+    
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Functions f = new Functions();
+            f.Info();// Non Static Method
+            
+            //Functions.Info();//Static Method Calling
+
+            Console.ReadKey();
+
+        }
+    }
+}
+-----------
+
+    // Paramter With No Return
+    class Functions
+    {
+        string name;
+        public void Info(string names)
+        {
+             name = names;
+
+            Console.WriteLine("Name:" + name);
+
+        }
+
+    }
+    
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Functions f = new Functions();
+            f.Info("Devraj+Jibin");// Non Static Method
+            
+            //Functions.Info();//Static Method Calling
+
+            Console.ReadKey();
+
+        }
+    }
+}
+------------------------
+
+    // No Paramter With  Return
+    class Functions
+    {
+        
+        public int add()
+        {
+            int a = 4, b = 6, c;
+            c = a + b;
+            return c;
+          
+        
+        }
+
+    }
+    
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Functions f = new Functions();
+            int z=f.add();
+            Console.WriteLine("Add is:" +z);   
+            Console.ReadKey();
+
+        }
+    }
+}
+------------------------
+
+    // Paramter With  Return
+    class Functions
+    {
+        
+        public int add(int a,int b)
+        {
+            int  c;
+            c = a + b;
+            return c;
+          
+        
+        }
+
+    }
+    
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Functions f = new Functions();
+            int x, y;
+            Console.WriteLine("Enter Two Number");
+            x = int.Parse(Console.ReadLine());
+            y = int.Parse(Console.ReadLine());
+            int z=f.add(x,y);
+            Console.WriteLine("Add is:" +z);   
+            Console.ReadKey();
+
+        }
+    }
+}

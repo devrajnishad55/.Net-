@@ -1,0 +1,102 @@
+Session - 5 | Decision Making Part - 1 | Full Stack Dot Net
+-----------------------------------------------------------
+
+Topic: Decision Making in C#
+
+What is Decision Making?
+- In real life, we make decisions based on certain conditions.
+- Similarly, in programming, we use decision-making statements to perform different actions based on different conditions.
+
+ Common Decision-Making Statements in C#:
+1. if
+2. if-else
+3. if-else-if ladder
+4. switch
+
+-----------------------------------------------------------
+
+1️.if Statement
+Syntax:
+if (condition)
+{
+    // code to execute if condition is true
+}
+
+Example:
+int age = 20;
+if (age >= 18)
+{
+    Console.WriteLine("You are eligible to vote.");
+}
+
+Real-World Example:
+- If it is raining, take an umbrella.
+
+-----------------------------------------------------------
+
+2️.if-else Statement
+Syntax:
+if (condition)
+{
+    // code if condition is true
+}
+else
+{
+    // code if condition is false
+}
+
+Example:
+int marks = 45;
+if (marks >= 40)
+{
+    Console.WriteLine("You passed the exam.");
+}
+else
+{
+    Console.WriteLine("You failed the exam.");
+}
+
+Real-World Example:
+- If the shop is open, go shopping; else stay home.
+
+-----------------------------------------------------------
+
+3️.if-else-if Ladder
+Syntax:
+if (condition1)
+{
+    // code
+}
+else if (condition2)
+{
+    // code
+}
+else
+{
+    // code
+}
+
+Example:
+int marks = 85;
+if (marks >= 90)
+{
+    Console.WriteLine("Grade A");
+}
+else if (marks >= 75)
+{
+    Console.WriteLine("Grade B");
+}
+else if (marks >= 60)
+{
+    Console.WriteLine("Grade C");
+}
+else
+{
+    Console.WriteLine("Fail");
+}
+
+-----------------------------------------------------------
+
+Summary:
+- Decision-making helps to control the flow of execution based on conditions.
+- Choose the right structure based on your needs.

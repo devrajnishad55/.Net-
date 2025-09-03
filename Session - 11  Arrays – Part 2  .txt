@@ -1,0 +1,123 @@
+Session - 11  Arrays – Part 2  
+
+---------------------------------------------------  
+- Topics Covered in This Session:
+1. Array with User Input  
+2. Displaying Array using Loop  
+3. Sum & Average of Array  
+4. Array Sorting  
+5. Array Reverse  
+
+---------------------------------------------------  
+- 1. Accepting Array Values from User
+
+using System;
+
+class Demo  
+{  
+   static void Main()  
+   {  
+      int[] marks = new int[5];  
+      Console.WriteLine("Enter marks for 5 subjects:");
+
+      for (int i = 0; i < 5; i++)  
+      {  
+         Console.Write("Subject " + (i+1) + ": ");  
+         marks[i] = Convert.ToInt32(Console.ReadLine());  
+      }
+
+      Console.WriteLine("Marks entered are:");
+      for (int i = 0; i < 5; i++)  
+      {  
+         Console.WriteLine("Subject " + (i+1) + ": " + marks[i]);  
+      }  
+   }  
+}
+
+---------------------------------------------------  
+- 2. Calculate Sum and Average of Array
+
+int sum = 0;
+for (int i = 0; i < marks.Length; i++)  
+{  
+   sum += marks[i];  
+}
+double average = (double)sum / marks.Length;
+
+Console.WriteLine("Total Marks: " + sum);  
+Console.WriteLine("Average Marks: " + average);  
+
+---------------------------------------------------  
+- 3. Sort the Array
+
+Array.Sort(marks);  
+Console.WriteLine("Marks in Ascending Order:");  
+foreach (int m in marks)  
+{  
+   Console.WriteLine(m);  
+}
+
+---------------------------------------------------  
+- 4. Reverse the Array
+
+Array.Reverse(marks);  
+Console.WriteLine("Marks in Descending Order:");  
+foreach (int m in marks)  
+{  
+   Console.WriteLine(m);  
+}
+
+---------------------------------------------------  
+# Real-World Example: Attendance Count
+
+- Company records attendance of 7 days using array.
+
+int[] attendance = new int[7];  
+for (int i = 0; i < 7; i++)  
+{  
+   Console.Write("Day " + (i+1) + " attendance: ");  
+   attendance[i] = Convert.ToInt32(Console.ReadLine());  
+}  
+// Print Total & Average
+int total = attendance.Sum();  
+double avg = attendance.Average();  
+
+Console.WriteLine("Total: " + total);  
+Console.WriteLine("Average: " + avg);  
+
+---------------------------------------------------  
+# Summary:
+
+- User Input in Array  
+- Loop for Processing  
+- Sorting & Reversing  
+- Real-world use: marks, attendance, prices, scores  
+
+============
+
+class SortArrayDemo  
+{  
+   static void Main()  
+   {  
+      // Step 1: Declare and Initialize Array
+      int[] prices = { 250, 100, 300, 150, 200 };  
+
+      // Step 2: Display Original Array
+      Console.WriteLine("Original Prices:");  
+      foreach (int p in prices)  
+      {  
+         Console.WriteLine(p);  
+      }  
+
+      // Step 3: Sort the Array (Ascending Order)
+      Array.Sort(prices);  
+
+      // Step 4: Display Sorted Array
+      Console.WriteLine("\nPrices After Sorting (Ascending):");  
+      foreach (int p in prices)  
+      {  
+         Console.WriteLine(p);  
+      }  
+   }  
+}
+

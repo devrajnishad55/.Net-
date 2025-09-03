@@ -1,0 +1,147 @@
+Lecture 13 – Exception Handling in C#
+
+1) What is an Exception?
+   - Exception = runtime error (error while program is running).
+   - Examples: divide by zero, file not found, null reference.
+
+2) Why Exception Handling?
+   - To prevent program crash.
+   - To provide meaningful error messages.
+   - To handle errors gracefully.
+
+3) Keywords in Exception Handling:
+   try       → block where code may throw exception
+   catch     → block to handle exception
+   finally   → block that always executes (optional)
+   throw     → to manually throw exception
+
+----------------------------------------------------
+
+Example 1: Basic try-catch
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        try
+        {
+            int a = 10, b = 0;
+            int c = a / b;    // error: divide by zero
+            Console.WriteLine(c);
+        }
+        catch (DivideByZeroException e)
+        {
+            Console.WriteLine("Error: " + e.Message);
+        }
+    }
+}
+
+Output:
+Error: Attempted to divide by zero.
+
+----------------------------------------------------
+
+Example 2: Multiple catch blocks
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        try
+        {
+            int[] arr = new int[3];
+            arr[5] = 10;    // Index out of range
+        }
+        catch (DivideByZeroException e)
+        {
+            Console.WriteLine("Divide by zero error");
+        }
+        catch (IndexOutOfRangeException e)
+        {
+            Console.WriteLine("Array index out of range");
+        }
+        catch (Exception e)
+        {
+            Console.WriteLine("General error: " + e.Message);
+        }
+    }
+}
+
+Output:
+Array index out of range
+
+----------------------------------------------------
+
+Example 3: Finally block
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        try
+        {
+            string s = null;
+            Console.WriteLine(s.Length);   // null reference
+        }
+        catch (Exception e)
+        {
+            Console.WriteLine("Error: " + e.Message);
+        }
+        finally
+        {
+            Console.WriteLine("Finally block always executes");
+        }
+    }
+}
+
+Output:
+Error: Object reference not set to an instance of an object.
+Finally block always executes
+
+----------------------------------------------------
+
+Example 4: Throw keyword
+
+using System;
+
+class Program
+{
+    static void CheckAge(int age)
+    {
+        if (age < 18)
+            throw new ArithmeticException("Not eligible to vote");
+        else
+            Console.WriteLine("Eligible to vote");
+    }
+
+    static void Main()
+    {
+        try
+        {
+            CheckAge(15);
+        }
+        catch (ArithmeticException e)
+        {
+            Console.WriteLine("Error: " + e.Message);
+        }
+    }
+}
+
+Output:
+Error: Not eligible to vote
+
+----------------------------------------------------
+
+Summary:
+- Exception = runtime error.
+- try → risky code
+- catch → handle error
+- finally → always executes
+- throw → manually raise exception
+- Prevents program crash and improves user experience.

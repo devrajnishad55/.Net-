@@ -1,0 +1,86 @@
+Session - 1: Overview of .NET Full Stack Web Development
+=========================================================
+
+What is Full Stack Development?
+-------------------------------
+A Full Stack Developer creates both:
+1. Frontend (what user sees)
+2. Backend (what works behind the screen)
+3. Database (where data is stored)
+
+Real Life Example:
+------------------
+Imagine a food delivery app like Zomato or Swiggy.
+- Frontend: What users see — menus, images, buttons
+- Backend: Takes order, checks restaurant, confirms delivery
+- Database: Stores your name, address, past orders
+
+Technologies Used in .NET Full Stack:
+-------------------------------------
+1. Frontend:
+   - HTML: Structure of the webpage
+   - CSS: Colors, fonts, layout
+   - JavaScript: Clicks, popups, live updates
+   - Bootstrap: Mobile-friendly design
+   - React.js or Angular: Advanced frontend
+
+2. Backend (using Microsoft .NET):
+   - C#: Programming language
+   - ASP.NET Core: Creates server logic (e.g., login system)
+   - MVC: Divides project into Model, View, Controller
+
+3. Database:
+   - SQL Server: Stores user and product data
+   - Entity Framework: Makes it easy to connect C# with database
+
+Real Life Example (Online Shopping):
+------------------------------------
+- User opens website → sees product list (Frontend)
+- Clicks “Buy” → server checks stock & confirms order (Backend)
+- Order saved in database → admin can see it later (Database)
+
+Tools Required:
+---------------
+- Visual Studio: Write & run C# code
+- SQL Server: Store and manage data
+- Git & GitHub: Save and track your code
+- Postman: Test your backend APIs
+
+Step-by-Step Learning Path:
+---------------------------
+1. Start with HTML, CSS, JavaScript
+2. Learn Bootstrap to design smart UIs
+3. Learn C# programming basics
+4. Build backend using ASP.NET Core MVC
+5. Connect your project to SQL Server using Entity Framework
+6. Test your code using Postman
+7. Upload projects to GitHub
+8. Practice creating real-world projects
+
+Job Roles:
+----------
+- .NET Full Stack Developer
+- Web Developer (C#, ASP.NET)
+- Backend Developer
+- Software Engineer
+
+Benefits:
+---------
+- Strong career demand in India & abroad
+- Microsoft technology – very stable
+- Used in Banking, Government, ERP, CRM
+- Easy for beginners to get started
+- High salary for skilled developers
+
+Simple Project Idea:
+--------------------
+Build a "Student Management System":
+- Add student (name, age, class)
+- View student list
+- Edit student details
+- Delete student
+
+Frontend: HTML + CSS + Bootstrap  
+Backend: ASP.NET Core + C#  
+Database: SQL Server + Entity Framework
+

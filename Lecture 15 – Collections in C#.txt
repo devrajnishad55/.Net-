@@ -1,0 +1,174 @@
+Lecture 15 – Collections in C#
+
+1) What is a Collection?
+   - Collection is a group of objects stored together.
+   - Unlike arrays, collections can grow or shrink dynamically.
+   - Found in System.Collections and System.Collections.Generic namespaces.
+
+2) Types of Collections:
+   a) Non-Generic Collections (System.Collections)
+      - ArrayList
+      - Hashtable
+      - Stack
+      - Queue
+
+   b) Generic Collections (System.Collections.Generic)
+      - List<T>
+      - Dictionary<TKey, TValue>
+      - Stack<T>
+      - Queue<T>
+      - SortedList<TKey, TValue>
+
+----------------------------------------------------
+
+Example 1: ArrayList (Non-Generic)
+
+using System;
+using System.Collections;
+
+class Program
+{
+    static void Main()
+    {
+        ArrayList list = new ArrayList();
+        list.Add(10);
+        list.Add("Hello");
+        list.Add(20.5);
+
+        foreach (var item in list)
+        {
+            Console.WriteLine(item);
+        }
+    }
+}
+
+Output:
+10
+Hello
+20.5
+
+----------------------------------------------------
+
+Example 2: List<T> (Generic)
+
+using System;
+using System.Collections.Generic;
+
+class Program
+{
+    static void Main()
+    {
+        List<string> names = new List<string>();
+        names.Add("Rahul");
+        names.Add("Priya");
+        names.Add("Amit");
+
+        foreach (string n in names)
+        {
+            Console.WriteLine(n);
+        }
+    }
+}
+
+Output:
+Rahul
+Priya
+Amit
+
+----------------------------------------------------
+
+Example 3: Dictionary<TKey, TValue>
+
+using System;
+using System.Collections.Generic;
+
+class Program
+{
+    static void Main()
+    {
+        Dictionary<int, string> students = new Dictionary<int, string>();
+        students.Add(1, "Rahul");
+        students.Add(2, "Priya");
+        students.Add(3, "Amit");
+
+        foreach (var s in students)
+        {
+            Console.WriteLine("Roll: " + s.Key + " Name: " + s.Value);
+        }
+    }
+}
+
+Output:
+Roll: 1 Name: Rahul
+Roll: 2 Name: Priya
+Roll: 3 Name: Amit
+
+----------------------------------------------------
+
+Example 4: Stack<T>
+
+using System;
+using System.Collections.Generic;
+
+class Program
+{
+    static void Main()
+    {
+        Stack<int> st = new Stack<int>();
+        st.Push(10);
+        st.Push(20);
+        st.Push(30);
+
+        Console.WriteLine("Top element: " + st.Peek());
+
+        while (st.Count > 0)
+        {
+            Console.WriteLine("Removed: " + st.Pop());
+        }
+    }
+}
+
+Output:
+Top element: 30
+Removed: 30
+Removed: 20
+Removed: 10
+
+----------------------------------------------------
+
+Example 5: Queue<T>
+
+using System;
+using System.Collections.Generic;
+
+class Program
+{
+    static void Main()
+    {
+        Queue<string> q = new Queue<string>();
+        q.Enqueue("A");
+        q.Enqueue("B");
+        q.Enqueue("C");
+
+        Console.WriteLine("Front element: " + q.Peek());
+
+        while (q.Count > 0)
+        {
+            Console.WriteLine("Removed: " + q.Dequeue());
+        }
+    }
+}
+
+Output:
+Front element: A
+Removed: A
+Removed: B
+Removed: C
+
+----------------------------------------------------
+
+Summary:
+- Collections = group of objects.
+- Two types: Non-Generic and Generic.
+- Generic Collections (List, Dictionary, Stack, Queue) are type-safe and faster.
+- Useful for dynamic storage and retrieval of data.

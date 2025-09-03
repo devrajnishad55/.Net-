@@ -1,0 +1,91 @@
+Session - 7  Looping Statement – Part 1  
+------------------------------------------
+ What is a Loop?
+
+A loop allows you to execute a block of code repeatedly.
+
+Useful when you want to do the same task multiple times.
+
+------------------------------------------
+ Types of Loops in C# (.NET)
+
+1) for loop  
+2) while loop  
+3) do...while loop  
+4) foreach loop
+
+------------------------------------------
+1) for Loop
+
+Used when you know how many times to loop.
+
+Syntax:
+for(initialization; condition; increment) {
+   // statements
+}
+
+Example:
+for(int i = 1; i <= 5; i++) {
+   Console.WriteLine("Number: " + i);
+}
+
+Output:
+Number: 1  
+Number: 2  
+Number: 3  
+Number: 4  
+Number: 5  
+
+------------------------------------------
+2) while Loop
+
+Used when number of repetitions is unknown.
+
+Syntax:
+while(condition) {
+   // statements
+}
+
+Example:
+int i = 1;
+while(i <= 3) {
+   Console.WriteLine("Hello");
+   i++;
+}
+
+Output:
+Hello  
+Hello  
+Hello  
+
+------------------------------------------
+3) do...while Loop
+
+Executes block at least once, then checks condition.
+
+Syntax:
+do {
+   // statements
+} while(condition);
+
+Example:
+int i = 1;
+do {
+   Console.WriteLine(i);
+   i++;
+} while(i <= 3);
+
+Output:
+1  
+2  
+3
+
+------------------------------------------
+Looping Notes:
+ for = known repetition
+ while = unknown repetition
+ do...while = runs at least once
+
+------------------------------------------
+Next: Part 2 will cover nested loops, break, continue
+

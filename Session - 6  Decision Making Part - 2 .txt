@@ -1,0 +1,122 @@
+Session - 6 | Decision Making Part - 2 | Full Stack Dot Net  
+-----------------------------------------------------------
+
+Topic: switch, Ternary Operator, and Nested if  
+Let’s make computers take decisions like humans (but without overthinking).
+
+-----------------------------------------------------------
+
+1.switch Statement  
+---------------------
+Used when you have multiple choices to compare, like a menu card.
+
+Syntax:
+switch (variable)
+{
+    case value1:
+        // code
+        break;
+    case value2:
+        // code
+        break;
+    default:
+        // code
+        break;
+}
+
+Example:
+int day = 3;
+
+switch (day)
+{
+    case 1:
+        Console.WriteLine("Monday");
+        break;
+    case 2:
+        Console.WriteLine("Tuesday");
+        break;
+    case 3:
+        Console.WriteLine("Wednesday");
+        break;
+    default:
+        Console.WriteLine("Weekend!");
+        break;
+}
+
+Real-Life:
+switch (drink)
+{
+    case "tea": Console.WriteLine("You chose chai!"); break;
+    case "coffee": Console.WriteLine("Energy booster!"); break;
+    case "water": Console.WriteLine("Stay hydrated!"); break;
+    default: Console.WriteLine("Thanda matlab Coca Cola?"); break;
+}
+
+-----------------------------------------------------------
+
+2.Ternary Operator  
+----------------------
+Shortcut for if-else (for lazy coders )
+
+Syntax:
+condition ? true-statement : false-statement;
+
+Example:
+int age = 18;
+string result = (age >= 18) ? "Adult" : "Minor";
+Console.WriteLine(result); // Adult
+
+Real-Life:
+hungry ? "Order Pizza" : "Keep Studying";
+
+-----------------------------------	------------------------
+
+3.Nested if  
+----------------
+if inside an if (like Inception )
+
+Example:
+int marks = 80;
+if (marks >= 60)
+{
+    if (marks >= 75)
+    {
+        Console.WriteLine("Distinction!");
+    }
+    else
+    {
+        Console.WriteLine("First Class!");
+    }
+}
+else
+{
+    Console.WriteLine("Keep trying!");
+}
+
+Real-Life:
+if (weather == "rainy")
+{
+    if (umbrella == "yes")
+    {
+        Console.WriteLine("Let's go!");
+    }
+    else
+    {
+        Console.WriteLine("Stay home, Netflix time ");
+    }
+}
+else
+{
+    Console.WriteLine("Enjoy the sunshine!");
+}
+
+-----------------------------------------------------------
+
+Summary:
+- Use `switch` for neat multiple choices.
+- Use `? :` when you're feeling fancy.
+- Use nested if when your conditions need more... conditions. 
+
+Practice Time!
+Try writing a switch-case for your favorite food delivery app menu.
+

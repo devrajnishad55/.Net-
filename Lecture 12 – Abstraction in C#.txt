@@ -1,0 +1,221 @@
+Lecture 12 – Abstraction in C#
+
+1) What is Abstraction?
+   - Abstraction = "Hiding internal details and showing only essential features".
+   - Focuses on "What an object does" not "How it does".
+   - Achieved using:
+       a) Abstract Classes
+       b) Interfaces
+
+2) Why Abstraction?
+   - To hide complexity of code.
+   - To increase security by exposing only required functionalities.
+   - To provide a common standard for multiple classes.
+
+----------------------------------------------------
+
+3) Abstract Class
+   - Declared with "abstract" keyword.
+   - Cannot be instantiated (object cannot be created directly).
+   - Can have both abstract methods (without body) and normal methods.
+   - Child class must override abstract methods.
+
+Syntax:
+abstract class ClassName
+{
+    public abstract void Method1();
+	
+    public void NormalMethod()
+    {
+        // code
+    }
+}
+
+----------------------------------------------------
+
+Example 1: Abstract Class
+
+using System;
+
+abstract class Shape
+{
+    public abstract void Draw();   // abstract method
+}
+
+class Circle : Shape
+{
+    public override void Draw()
+    {
+        Console.WriteLine("Drawing Circle");
+    }
+}
+
+class Rectangle : Shape
+{
+    public override void Draw()
+    {
+        Console.WriteLine("Drawing Rectangle");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Shape s;
+
+        s = new Circle();
+        s.Draw();
+
+        s = new Rectangle();
+        s.Draw();
+    }
+}
+
+Output:
+Drawing Circle
+Drawing Rectangle
+
+----------------------------------------------------
+
+4) Interface
+   - Declared with "interface" keyword.
+   - Cannot contain fields, only method signatures (by default public & abstract).
+   - A class must implement all methods of the interface.
+   - Supports multiple inheritance.
+
+Syntax:
+interface IExample
+{
+    void Method1();
+	
+}
+
+class Demo : IExample
+{
+    public void Method1()
+    {
+        Console.WriteLine("Method implemented");
+    }
+}
+
+----------------------------------------------------
+
+Example 2: Interface
+
+using System;
+
+interface IVehicle
+{
+    void Start();
+    void Stop();
+}
+
+class Car : IVehicle
+{
+    public void Start()
+    {
+        Console.WriteLine("Car started");
+    }
+
+    public void Stop()
+    {
+        Console.WriteLine("Car stopped");
+    }
+}
+
+class Bike : IVehicle
+{
+    public void Start()
+    {
+        Console.WriteLine("Bike started");
+    }
+
+    public void Stop()
+    {
+        Console.WriteLine("Bike stopped");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        IVehicle v;
+
+        v = new Car();
+        v.Start();
+        v.Stop();
+
+        v = new Bike();
+        v.Start();
+        v.Stop();
+    }
+}
+
+Output:
+Car started
+Car stopped
+Bike started
+Bike stopped
+
+----------------------------------------------------
+
+5) Real World Example of Abstraction:
+   - ATM Machine:
+       * User sees → Insert card, Enter PIN, Withdraw money.
+       * Internal process (bank server connection, validation, cash dispenser) is hidden.
+       * Only necessary functions are shown to user.
+
+   - Example in C#:
+
+using System;
+
+abstract class ATM
+{
+    public abstract void Withdraw(int amount);
+
+}
+
+class SBI : ATM
+{
+    public override void Withdraw(int amount)
+    {
+        Console.WriteLine("SBI ATM withdraw " + amount);
+    }
+}
+
+class HDFC : ATM
+{
+    public override void Withdraw(int amount)
+    {
+        Console.WriteLine("HDFC ATM withdraw " + amount);
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        ATM a;
+
+        a = new SBI();
+        a.Withdraw(2000);
+
+        a = new HDFC();
+        a.Withdraw(5000);
+    }
+}
+
+Output:
+SBI ATM withdraw 2000
+HDFC ATM withdraw 5000
+
+----------------------------------------------------
+
+Summary:
+- Abstraction = Hiding internal details, showing only essentials.
+- Achieved using Abstract Classes and Interfaces.
+- Abstract Class → Can have both abstract + normal methods.
+- Interface → Only abstract methods (no body).
+- Real world → ATM, Car driving, Mobile Phone (we use features but don’t know internal logic).

@@ -1,0 +1,173 @@
+Lecture 10 – Inheritance in C#
+
+1) What is Inheritance?
+   - Process of creating a new class (child) from an existing class (parent).
+   - Child class gets all fields and methods of parent class.
+   - Used for reusability and method overriding.
+
+2) Syntax:
+   class Parent
+   {
+       // fields and methods
+   }
+
+   class Child : Parent
+   {
+       // new fields and methods
+   }
+
+3) Types of Inheritance in C#
+   a) Single Inheritance
+   b) Multilevel Inheritance
+   c) Hierarchical Inheritance
+   d) Hybrid (combination)
+   * Multiple inheritance not supported with classes, only with interfaces.
+
+----------------------------------------------------
+
+Example 1: Single Inheritance
+
+using System;
+
+class Animal
+{
+    public void Eat()
+    {
+        Console.WriteLine("Eating...");
+    }
+}
+
+class Dog : Animal
+{
+    public void Bark()
+    {
+        Console.WriteLine("Barking...");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Dog d = new Dog();
+        d.Eat();   // from Animal
+        d.Bark();  // from Dog
+    }
+}
+
+Output:
+Eating...
+Barking...
+
+----------------------------------------------------
+
+Example 2: Multilevel Inheritance
+
+using System;
+
+class Animal
+{
+    public void Eat()
+    {
+        Console.WriteLine("Eating...");
+    }
+}
+
+class Dog : Animal
+{
+    public void Bark()
+    {
+        Console.WriteLine("Barking...");
+    }
+}
+
+class BabyDog : Dog
+{
+    public void Weep()
+    {
+        Console.WriteLine("Weeping...");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        BabyDog b = new BabyDog();
+        b.Eat();
+        b.Bark();
+        b.Weep();
+    }
+}
+
+Output:
+Eating...
+Barking...
+Weeping...
+
+----------------------------------------------------
+
+Example 3: Hierarchical Inheritance
+
+using System;
+
+class Animal
+{
+    public void Eat()
+    {
+        Console.WriteLine("Eating...");
+    }
+}
+
+class Dog : Animal
+{
+    public void Bark()
+    {
+        Console.WriteLine("Barking...");
+    }
+}
+
+class Cat : Animal
+{
+    public void Meow()
+    {
+        Console.WriteLine("Meowing...");
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        Dog d = new Dog();
+        d.Eat();
+        d.Bark();
+
+        Cat c = new Cat();
+        c.Eat();
+        c.Meow();
+    }
+}
+
+Output:
+Eating...
+Barking...
+Eating...
+Meowing...
+
+----------------------------------------------------
+
+4) Keywords in Inheritance
+   - base : used to call parent class constructor or methods.
+   - override : used in method overriding.
+   - virtual : used in parent class to allow overriding.
+   
+----------------------------------------------------
+
+Summary:
+- Inheritance = reusability.
+- Child class uses features of parent.
+- Types: Single, Multilevel, Hierarchical, Hybrid.
+- Supports method overriding using virtual and override.
+- Multiple inheritance not allowed with classes (only interfaces).
+

@@ -1,0 +1,127 @@
+=====================================
+    LECTURE 8 – CONSTRUCTORS
+=====================================
+
+1] USE:
+   - Used to create an object.
+   - Allocates memory location for the object.
+
+2] FEATURES:
+   - Constructor name is same as class name.
+   - Constructor cannot return any value.
+   - When object is created → Constructor is called automatically.
+   - Declared in public part of class.
+
+3] SYNTAX:
+   access_specifier class_name(Parameter_List)
+   {
+       //block of code
+   }
+
+-------------------------------------
+ TYPES OF CONSTRUCTORS
+-------------------------------------
+
+1) DEFAULT CONSTRUCTOR (PARAMETERLESS)
+   - Does not accept any parameters.
+   - Used for default initialization.
+
+Example:
+namespace APP2
+{
+    class Default
+    {
+        public Default()
+        {
+            Console.WriteLine("This is one Default Constructor");
+        }
+    }
+
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Default s = new Default();   // Constructor call
+            Console.ReadKey();
+        }
+    }
+}
+
+-------------------------------------
+
+2) PARAMETERIZED CONSTRUCTOR (WITH ARGUMENTS)
+   - Accepts parameters.
+   - Used to initialize object with specific values.
+
+Example:
+namespace APP2
+{
+    class Params
+    {
+        int x, y;
+
+        public Params(int x, int y)
+        {
+            this.x = x;
+            this.y = y;
+
+            Console.WriteLine("Value of X => " + x);
+            Console.WriteLine("Value of Y => " + y);
+        }
+
+        public void dis()
+        {
+            int a, b, c;
+            Console.WriteLine("Enter two numbers");
+            a = int.Parse(Console.ReadLine());
+            b = int.Parse(Console.ReadLine());
+            c = a + b;
+            Console.WriteLine("Add is: " + c);
+        }
+    }
+
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Params obj = new Params(5, 8); // Constructor call
+            obj.dis();
+            Console.ReadKey();
+        }
+    }
+}
+
+=====================================
+        DESTRUCTOR
+=====================================
+
+1] USE:
+   - Used to destroy object.
+   - Used for cleanup before object is removed from memory.
+
+2] FEATURES:
+   - Same name as class but preceded with tilde (~).
+   - Cannot have parameters.
+   - Called automatically by Garbage Collector.
+
+Example:
+class Destructor
+{
+    public Destructor()
+    {
+        Console.WriteLine("Object has been created");
+    }
+
+    ~Destructor()
+    {
+        Console.WriteLine("Object has been Destroyed");
+    }
+}
+
+static void Main(string[] args)
+{
+    Destructor obj = new Destructor(); // Constructor call
+    // Destructor will be called automatically at end
+}
+
+=====================================
